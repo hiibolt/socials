@@ -16,7 +16,6 @@
 
 <div class="about">
 	<div class="intro">
-		<p class="lead">John White</p>
 		<p class="tagline">I rewrite Rust projects in Rust.</p>
 		<p class="bio">
 			Backend, systems, and the occasional compiler. NixOS + k8s when not shipping code.
@@ -61,13 +60,6 @@
 		flex-direction: column;
 		gap: 0.15rem;
 		flex-shrink: 0;
-	}
-
-	.lead {
-		margin: 0;
-		font-weight: 700;
-		font-size: 1.05rem;
-		letter-spacing: 0.01em;
 	}
 
 	.tagline {
@@ -125,10 +117,6 @@
 		margin-inline: auto;
 		justify-content: center;
 		font-size: clamp(0.9rem, 1.3vw, 1.05rem);
-	}
-
-	:global(.card.maximized) .lead {
-		font-size: clamp(1.25rem, 2.5vw, 1.75rem);
 	}
 
 	:global(.card.maximized) .tagline {

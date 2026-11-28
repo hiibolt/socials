@@ -12,8 +12,8 @@ export type GameItem = {
 };
 
 export const gameCatalog: GameItem[] = [
-	{ id: 'wordle', label: 'Wordle', component: Wordle as Component<Record<string, never>> },
 	{ id: 'sudoku', label: 'Sudoku', component: Sudoku as Component<Record<string, never>> },
+	{ id: 'wordle', label: 'Wordle', component: Wordle as Component<Record<string, never>> },
 	{ id: 'mines', label: 'Mines', component: Minesweeper as Component<Record<string, never>> },
 	{ id: 'snake', label: 'Snake', component: Snake as Component<Record<string, never>> }
 ];
